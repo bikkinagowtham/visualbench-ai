@@ -1,0 +1,6 @@
+{
+  "name": "VISUALBENCH AI",
+  "description": "Beyond Seeing. Towards Understanding. Multimodal visual intelligence, deterministic task generation, independent answer verification, and vision benchmarking platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
